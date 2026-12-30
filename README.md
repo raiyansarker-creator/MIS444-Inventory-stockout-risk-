@@ -1,6 +1,5 @@
 # MIS444-Inventory-stockout-risk-
 
-# E-Grocery Stockout Risk Radar
 
 Predicting which products (SKUs) of an e-grocery are **at risk of running out of stock** with machine-learning classification models.
 
