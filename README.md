@@ -43,7 +43,7 @@ Over 10 random splits the model averages 73.0% F1 and 92.7% ROC-AUC. Its main ga
 3. Open the notebook in Jupyter or Colab and choose **Run All** (about 1–2 minutes).
 
 ## Data
-Inventory Management E-Grocery (`InventoryData.csv`), Kaggle: _add the dataset link_
+Inventory Management E-Grocery (`InventoryData.csv`), Kaggle: (https://www.kaggle.com/datasets/mustofaahmad/inventory-management-grocery-industry/data)
 
 ## Limitations
 - The label follows a fixed formula, so the data may be simulated.
